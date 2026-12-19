@@ -4,7 +4,7 @@
 **Role:** Help Desk technician, Federal Aviation Administration  
 **MITRE ATT&CK:** [T1566 — Phishing](https://attack.mitre.org/techniques/T1566/)  
 **Cert Alignment:** CySA+ CS0-004, Domain 1 (Security Operations) and Domain 3 (Incident Response and Management)  
-**Date:** 2019  
+**Date:** 2019
 
 ---
 
@@ -99,4 +99,4 @@ There was no ticket for "design a phishing triage process." I built it because I
 
 ---
 
-*Part of the [cloud-security-lab-notes](https://github.com/JNewbrey87/cloud-security-lab-notes) portfolio, building toward Cloud Security Analyst and the CySA+ / SC-200 / SC-500 certifications.*
+*Part of the [cloud-security-lab-notes](https://github.com/JNewbrey87/cloud-security-lab-notes) portfolio, building toward infrastructure and cloud security engineering and the CySA+ / SC-200 / SC-500 certifications.*
