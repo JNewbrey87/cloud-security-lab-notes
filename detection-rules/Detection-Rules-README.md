@@ -88,4 +88,4 @@ All rules run on Wazuh v4.14.5 on an isolated VirtualBox host-only network with 
 
 ---
 
-*Part of the [cloud-security-lab-notes](https://github.com/JNewbrey87/cloud-security-lab-notes) portfolio, building toward Cloud Security Analyst and the CySA+ / SC-200 / SC-500 certifications.*
+*Part of the [cloud-security-lab-notes](https://github.com/JNewbrey87/cloud-security-lab-notes) portfolio, building toward infrastructure and cloud security engineering and the CySA+ / SC-200 / SC-500 certifications.*
