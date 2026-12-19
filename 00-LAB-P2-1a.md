@@ -4,7 +4,7 @@
 **Phase:** 2-1a | **Platform:** Azure Arc (hybrid), VirtualBox on Windows 11 Pro  
 **MITRE ATT&CK:** [T1078 — Valid Accounts](https://attack.mitre.org/techniques/T1078/), [T1562 — Impair Defenses](https://attack.mitre.org/techniques/T1562/) (via MCSB control coverage)  
 **Cert Alignment:** CySA+ CS0-004, Domain 2 (Vulnerability Management); SC-200  
-**Date:** June 2026  
+**Date:** June 2026
 
 ---
 
@@ -136,4 +136,4 @@ Still on my list from this one:
 
 ---
 
-*Part of the [cloud-security-lab-notes](https://github.com/JNewbrey87/cloud-security-lab-notes) portfolio, building toward Cloud Security Analyst and the CySA+ / SC-200 / SC-500 certifications.*
+*Part of the [cloud-security-lab-notes](https://github.com/JNewbrey87/cloud-security-lab-notes) portfolio, building toward infrastructure and cloud security engineering and the CySA+ / SC-200 / SC-500 certifications.*
