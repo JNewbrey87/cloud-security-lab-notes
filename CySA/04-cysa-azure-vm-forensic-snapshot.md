@@ -1,10 +1,10 @@
 # Cloud Forensic Acquisition: Snapshotting a Running Azure VM
 
-**Project:** CySA+ Lab Track, Incident Response  
-**Session:** 04 | **Platform:** Microsoft Azure, Azure CLI in Cloud Shell (Bash)  
-**Target:** Windows Server 2022 Datacenter VM, Standard_D2s_v3, East US  
-**Cert Alignment:** CySA+ CS0-004, Domain 3 (Incident Response and Management), with Domain 1 (Security Operations) as secondary  
-**Date:** October 2026  
+**Project:** CySA+ Lab Track, Incident Response
+**Session:** 04 | **Platform:** Microsoft Azure, Azure CLI in Cloud Shell (Bash)
+**Target:** Windows Server 2022 Datacenter VM, Standard_D2s_v3, East US
+**Cert Alignment:** CySA+ CS0-004, Domain 3 (Incident Response and Management), with Domain 1 (Security Operations) as secondary
+**Date:** October 2026
 
 ---
 
@@ -108,4 +108,4 @@ This is where a shortcut caught up with me. I was short on time, so instead of c
 
 ---
 
-*Part of the [cloud-security-lab-notes](https://github.com/JNewbrey87/cloud-security-lab-notes) portfolio, building toward Cloud Security Analyst and the CySA+ / SC-200 / SC-500 certifications.*
+*Part of the [cloud-security-lab-notes](https://github.com/JNewbrey87/cloud-security-lab-notes) portfolio, building toward infrastructure and cloud security engineering and the CySA+ / SC-200 / SC-500 certifications.*
