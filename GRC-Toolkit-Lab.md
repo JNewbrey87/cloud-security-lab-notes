@@ -6,7 +6,7 @@
 **Frameworks Assessed:** SOC 2 (AICPA Trust Services Criteria), GLBA Safeguards Rule (16 C.F.R. Part 314)  
 **Cert Alignment:** CySA+ CS0-004, Domain 4 (Reporting and Communication)  
 **Status:** Assessment complete; findings documented; remediation still open  
-**Date:** May 19, 2026  
+**Date:** May 19, 2026
 
 ---
 
@@ -160,4 +160,4 @@ The remediation from this assessment is still open. Still on my list:
 
 ---
 
-*Part of the [cloud-security-lab-notes](https://github.com/JNewbrey87/cloud-security-lab-notes) portfolio, building toward Cloud Security Analyst and the CySA+ / SC-200 / SC-500 certifications.*
+*Part of the [cloud-security-lab-notes](https://github.com/JNewbrey87/cloud-security-lab-notes) portfolio, building toward infrastructure and cloud security engineering and the CySA+ / SC-200 / SC-500 certifications.*
