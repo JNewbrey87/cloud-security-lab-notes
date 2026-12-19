@@ -4,7 +4,7 @@
 **Phase:** 1c | **Platform:** VirtualBox on Windows 11 Pro  
 **MITRE ATT&CK:** [T1110 — Brute Force](https://attack.mitre.org/techniques/T1110/) (primary); [T1070.006 — Indicator Removal: Timestomp](https://attack.mitre.org/techniques/T1070/006/), [T1562 — Impair Defenses](https://attack.mitre.org/techniques/T1562/) (bonus finding)  
 **Cert Alignment:** CySA+ CS0-004, Domain 1 (Security Operations); SC-200  
-**Date:** June 2026  
+**Date:** June 2026
 
 ---
 
@@ -138,4 +138,4 @@ At one point I changed the clock on the jump box by hand, and Wazuh's built-in r
 
 ---
 
-*Part of the [cloud-security-lab-notes](https://github.com/JNewbrey87/cloud-security-lab-notes) portfolio, building toward Cloud Security Analyst and the CySA+ / SC-200 / SC-500 certifications.*
+*Part of the [cloud-security-lab-notes](https://github.com/JNewbrey87/cloud-security-lab-notes) portfolio, building toward infrastructure and cloud security engineering and the CySA+ / SC-200 / SC-500 certifications.*
