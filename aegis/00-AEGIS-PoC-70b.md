@@ -187,4 +187,4 @@ Ideas from the original list I haven't gotten to:
 
 ---
 
-*Part of the [cloud-security-lab-notes](https://github.com/JNewbrey87/cloud-security-lab-notes) portfolio, building toward Cloud Security Analyst and the CySA+ / SC-200 / SC-500 certifications.*
+*Part of the [cloud-security-lab-notes](https://github.com/JNewbrey87/cloud-security-lab-notes) portfolio, building toward infrastructure and cloud security engineering and the CySA+ / SC-200 / SC-500 certifications.*
