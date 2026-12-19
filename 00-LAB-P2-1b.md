@@ -4,7 +4,7 @@
 **Phase:** 2-1b | **Platform:** VirtualBox on Windows 11 Pro (ZX-A3G15)  
 **MITRE ATT&CK:** [T1110 — Brute Force](https://attack.mitre.org/techniques/T1110/), [T1110.001 — Password Guessing](https://attack.mitre.org/techniques/T1110/001/), [T1136.001 — Create Account: Local Account](https://attack.mitre.org/techniques/T1136/001/), [T1543.003 — Create or Modify System Process: Windows Service](https://attack.mitre.org/techniques/T1543/003/)  
 **Cert Alignment:** CySA+ CS0-004, Domain 1 (Security Operations); SC-200  
-**Date:** July 2026  
+**Date:** July 2026
 
 ---
 
@@ -183,4 +183,4 @@ Still on my list:
 
 ---
 
-*Part of the [cloud-security-lab-notes](https://github.com/JNewbrey87/cloud-security-lab-notes) portfolio, building toward Cloud Security Analyst and the CySA+ / SC-200 / SC-500 certifications.*
+*Part of the [cloud-security-lab-notes](https://github.com/JNewbrey87/cloud-security-lab-notes) portfolio, building toward infrastructure and cloud security engineering and the CySA+ / SC-200 / SC-500 certifications.*
